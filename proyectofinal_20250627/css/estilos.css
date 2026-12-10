@@ -1,0 +1,1031 @@
+
+/* ==========================================
+   STEND BEAUTY STUDIO
+   HOJA DE ESTILOS GENERAL
+   PALETA DE 4 COLORES
+========================================== */
+
+
+/* ==========================================
+   1. CONFIGURACIÓN GENERAL
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FDF6F0;
+    color: #211D1D;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, serif;
+    color: #7A273A;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    transition: 0.3s;
+}
+
+address {
+    font-style: normal;
+}
+
+
+/* ==========================================
+   2. MENÚ DE NAVEGACIÓN
+========================================== */
+
+header {
+    background-color: #7A273A;
+    padding: 20px 35px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav,
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h1,
+.navbar h2 {
+    color: #FDF6F0;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+nav ul,
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a,
+.menu a {
+    color: #FDF6F0;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover,
+.menu a:hover {
+    color: #F1E4DC;
+    background-color: #211D1D;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+
+/* ==========================================
+   3. CONTENIDO GENERAL
+========================================== */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+section h1,
+section h2 {
+    margin-bottom: 15px;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+.contenido {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 45px 30px;
+}
+
+
+/* IMAGEN PRINCIPAL - INICIO */
+
+#inicio img {
+    width: 100%;
+    max-width: 450px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 0 auto 25px;
+}
+
+
+/* ==========================================
+   4. PÁGINA INICIO
+========================================== */
+
+#inicio {
+    text-align: center;
+    background-color: #F1E4DC;
+    padding: 70px 30px;
+    border-radius: 13px;
+}
+
+#inicio h2 {
+    font-size: 38px;
+}
+
+#inicio a {
+    display: inline-block;
+    background-color: #7A273A;
+    color: #FDF6F0;
+    text-decoration: none;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 25px;
+}
+
+#inicio a:hover {
+    background-color: #211D1D;
+}
+
+
+/* TARJETAS DE SERVICIOS */
+
+.contenedor-servicios,
+.contenedor-catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.contenedor-servicios .tarjeta,
+.contenedor-catalogo .tarjeta {
+    background-color: #FDF6F0;
+    flex: 1 1 250px;
+    border: 1px solid #F1E4DC;
+    border-radius: 13px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.contenedor-servicios .tarjeta img,
+.contenedor-catalogo .tarjeta img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.contenedor-servicios .tarjeta h2,
+.contenedor-servicios .tarjeta h3,
+.contenedor-servicios .tarjeta p,
+.contenedor-catalogo .tarjeta h2,
+.contenedor-catalogo .tarjeta h3,
+.contenedor-catalogo .tarjeta p {
+    margin: 12px;
+}
+
+.contenedor-servicios .tarjeta:hover,
+.contenedor-catalogo .tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ==========================================
+   5. PÁGINA NOSOTROS
+========================================== */
+
+.encabezado {
+    margin-bottom: 50px;
+}
+
+.encabezado h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #7A273A;
+    margin-bottom: 18px;
+}
+
+.encabezado h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.encabezado p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #211D1D;
+    max-width: 1100px;
+}
+
+
+/* TÍTULOS DE SECCIÓN */
+
+.titulo-seccion {
+    margin-bottom: 25px;
+}
+
+.titulo-seccion span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #211D1D;
+}
+
+.titulo-seccion h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #7A273A;
+    margin: 12px 0;
+}
+
+.titulo-seccion p {
+    font-size: 13px;
+    color: #211D1D;
+}
+
+
+/* QUIÉNES SOMOS */
+
+.nosotros {
+    margin-bottom: 60px;
+}
+
+.presentacion {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.presentacion .tarjeta {
+    flex: 1 1 calc(50% - 13px);
+}
+
+
+/* TARJETAS DE NOSOTROS */
+
+.presentacion .tarjeta,
+.dos-columnas .tarjeta {
+    background-color: #F1E4DC;
+    border: 1px solid #F1E4DC;
+    border-radius: 13px;
+    padding: 32px;
+    transition: 0.3s;
+}
+
+.presentacion .tarjeta:hover,
+.dos-columnas .tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(33, 29, 29, 0.09);
+}
+
+.presentacion .tarjeta span,
+.dos-columnas .tarjeta span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #7A273A;
+}
+
+.presentacion .tarjeta h3,
+.dos-columnas .tarjeta h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #7A273A;
+    margin: 22px 0 15px;
+}
+
+.presentacion .tarjeta p,
+.dos-columnas .tarjeta p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #211D1D;
+}
+
+
+/* TARJETA PRINCIPAL */
+
+.tarjeta-principal {
+    min-height: 270px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* TARJETA DE FILOSOFÍA */
+
+.presentacion .tarjeta-frase {
+    background-color: #7A273A;
+    min-height: 270px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.presentacion .tarjeta-frase span,
+.presentacion .tarjeta-frase h3,
+.presentacion .tarjeta-frase p {
+    color: #FDF6F0;
+}
+
+
+/* MISIÓN Y VISIÓN */
+
+.mision-vision {
+    margin-bottom: 60px;
+}
+
+.dos-columnas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.dos-columnas .tarjeta {
+    flex: 1 1 calc(50% - 13px);
+    min-height: 230px;
+}
+
+.dos-columnas .tarjeta-vino {
+    background-color: #7A273A;
+    border-color: #7A273A;
+}
+
+.dos-columnas .tarjeta-vino span,
+.dos-columnas .tarjeta-vino h3,
+.dos-columnas .tarjeta-vino p {
+    color: #FDF6F0;
+}
+
+
+/* NUESTROS VALORES */
+
+.valores {
+    margin-bottom: 60px;
+}
+
+.valores-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.valor {
+    flex: 1 1 calc(25% - 15px);
+    background-color: #F1E4DC;
+    border: 1px solid #F1E4DC;
+    border-radius: 13px;
+    padding: 25px;
+    min-height: 190px;
+    transition: 0.3s;
+}
+
+.valor:hover {
+    transform: translateY(-4px);
+}
+
+.valor span {
+    font-size: 13px;
+    color: #7A273A;
+    letter-spacing: 2px;
+}
+
+.valor h3 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    color: #7A273A;
+    margin: 22px 0 12px;
+}
+
+.valor p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #211D1D;
+}
+
+
+/* VALOR DESTACADO */
+
+.valor-vino {
+    background-color: #7A273A;
+    border-color: #7A273A;
+}
+
+.valor-vino span,
+.valor-vino h3,
+.valor-vino p {
+    color: #FDF6F0;
+}
+
+
+/* LISTA DE VALORES */
+
+.lista-valores {
+    margin: 20px 0;
+    padding-left: 25px;
+    line-height: 1.8;
+}
+
+.lista-valores li {
+    margin-bottom: 8px;
+}
+
+
+/* INFORMACIÓN COMPLEMENTARIA */
+
+.informacion-extra {
+    background-color: #F1E4DC;
+    padding: 25px;
+    margin: 35px 0;
+    border-radius: 15px;
+}
+
+.informacion-extra h2 {
+    margin-bottom: 12px;
+}
+
+
+/* TABLA DE SERVICIOS */
+
+.servicios {
+    margin-bottom: 60px;
+}
+
+.tabla-contenedor {
+    background-color: #F1E4DC;
+    border: 1px solid #F1E4DC;
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background-color: #7A273A;
+    color: #FDF6F0;
+    padding: 19px 25px;
+    font-size: 13px;
+}
+
+td {
+    padding: 19px 25px;
+    font-size: 14px;
+    color: #211D1D;
+    border-bottom: 1px solid #FDF6F0;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: #FDF6F0;
+}
+
+
+/* DETALLE ESPECIAL */
+
+.detalle {
+    background-color: #7A273A;
+    color: #FDF6F0;
+    border-radius: 13px;
+    text-align: center;
+    padding: 55px 35px;
+    margin-bottom: 55px;
+}
+
+.detalle span {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #F1E4DC;
+}
+
+.detalle h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin: 20px 0;
+    color: #FDF6F0;
+}
+
+.detalle p {
+    max-width: 680px;
+    margin: 0 auto 25px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #FDF6F0;
+}
+
+
+/* BOTONES */
+
+.boton {
+    display: inline-block;
+    background-color: #7A273A;
+    color: #FDF6F0;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #211D1D;
+}
+
+
+/* ==========================================
+   6. PÁGINA CATÁLOGO
+========================================== */
+
+.precio {
+    color: #7A273A;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 15px;
+}
+
+
+/* ==========================================
+   7. PÁGINA CONTACTO
+========================================== */
+
+/* INFORMACIÓN DE CONTACTO */
+
+.contacto {
+    margin-bottom: 60px;
+}
+
+.contacto > h2,
+.horario > h2,
+.ubicacion > h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #7A273A;
+    margin-bottom: 25px;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.tarjetas .tarjeta {
+    flex: 1 1 calc(50% - 13px);
+    background-color: #F1E4DC;
+    border: 1px solid #F1E4DC;
+    border-radius: 13px;
+    padding: 28px;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.tarjetas .tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(33, 29, 29, 0.1);
+}
+
+.tarjetas .tarjeta span {
+    color: #7A273A;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 28px;
+}
+
+.tarjetas .tarjeta h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    color: #7A273A;
+    margin-bottom: 15px;
+}
+
+.tarjetas .tarjeta p {
+    color: #211D1D;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.tarjetas .tarjeta a {
+    color: #7A273A;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    margin-top: auto;
+}
+
+.tarjetas .tarjeta a:hover {
+    color: #211D1D;
+    text-decoration: underline;
+}
+
+.tarjetas .tarjeta address {
+    color: #7A273A;
+}
+
+
+/* HORARIO */
+
+.horario {
+    margin-bottom: 60px;
+}
+
+.subtitulo {
+    color: #211D1D;
+    font-size: 14px;
+    margin-top: -12px;
+    margin-bottom: 25px;
+}
+
+.horario .tabla-contenedor {
+    background-color: #F1E4DC;
+    border: 1px solid #F1E4DC;
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+.lista-horario {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-horario li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 25px;
+    font-size: 14px;
+    color: #211D1D;
+    border-bottom: 1px solid #FDF6F0;
+}
+
+.lista-horario li:last-child {
+    border-bottom: none;
+}
+
+.lista-horario li:hover {
+    background-color: #FDF6F0;
+}
+
+.cerrado {
+    color: #7A273A;
+    font-weight: bold;
+}
+
+
+/* INSTAGRAM */
+
+.instagram {
+    background-color: #F1E4DC;
+    border: 1px solid #F1E4DC;
+    border-radius: 13px;
+    padding: 40px;
+    margin-bottom: 60px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.instagram-texto {
+    flex: 1.3;
+}
+
+.instagram-cuadro {
+    flex: 1;
+    min-width: 0;
+    background-color: #7A273A;
+    color: #FDF6F0;
+    min-height: 220px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.instagram-texto span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #7A273A;
+}
+
+.instagram-texto h2 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    color: #7A273A;
+    margin: 18px 0;
+}
+
+.instagram-texto p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #211D1D;
+    margin-bottom: 25px;
+}
+
+
+/* CUADRO DECORATIVO INSTAGRAM */
+
+.instagram-cuadro p {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.instagram-cuadro h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    color: #FDF6F0;
+}
+
+.instagram-cuadro span {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #F1E4DC;
+}
+
+
+/* UBICACIÓN */
+
+.ubicacion {
+    margin-bottom: 55px;
+}
+
+.ubicacion-cuadro {
+    background-color: #F1E4DC;
+    border-radius: 13px;
+    padding: 55px 25px;
+    text-align: center;
+}
+
+.ubicacion-cuadro span {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #7A273A;
+}
+
+.ubicacion-cuadro h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #7A273A;
+    margin: 18px auto;
+}
+
+.ubicacion-cuadro p {
+    font-size: 13px;
+    color: #211D1D;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.ubicacion-cuadro img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+/* ==========================================
+   8. PIE DE PÁGINA GENERAL
+========================================== */
+
+footer {
+    background-color: #211D1D;
+    color: #FDF6F0;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    margin: 5px;
+    color: #FDF6F0;
+}
+
+
+/* ==========================================
+   9. ADAPTACIÓN PARA TABLETS
+========================================== */
+
+@media (max-width: 900px) {
+
+    .valores-grid .valor {
+        flex-basis: calc(50% - 10px);
+    }
+
+}
+
+
+/* ==========================================
+   10. ADAPTACIÓN PARA CELULARES
+========================================== */
+
+@media (max-width: 700px) {
+
+    .contenedor-catalogo .tarjeta {
+        flex: 1 1 220px;
+    }
+
+    .tarjeta {
+        padding: 18px;
+    }
+
+    .valores {
+        padding: 40px 20px;
+    }
+
+    .servicios {
+        padding: 40px 20px;
+    }
+
+}
+
+
+/* ==========================================
+   11. ADAPTACIÓN PARA PANTALLAS PEQUEÑAS
+========================================== */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 22px 15px;
+    }
+
+    nav,
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul,
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .navbar h2 {
+        font-size: 22px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    #inicio h2 {
+        font-size: 28px;
+    }
+
+    main,
+    .contenido {
+        width: 94%;
+    }
+
+    .contenido {
+        padding: 30px 18px;
+    }
+
+    .encabezado h1 {
+        font-size: 30px;
+    }
+
+    .presentacion .tarjeta,
+    .dos-columnas .tarjeta {
+        flex-basis: 100%;
+    }
+
+    .valores-grid .valor {
+        flex-basis: calc(50% - 6px);
+    }
+
+    .valores-grid {
+        gap: 12px;
+    }
+
+    .presentacion .tarjeta,
+    .dos-columnas .tarjeta,
+    .valor {
+        padding: 22px 18px;
+    }
+
+    .presentacion .tarjeta h3,
+    .dos-columnas .tarjeta h3 {
+        font-size: 20px;
+    }
+
+    .valor h3 {
+        font-size: 17px;
+    }
+
+    td,
+    th {
+        padding: 14px 12px;
+        font-size: 12px;
+    }
+
+    .detalle h2 {
+        font-size: 26px;
+    }
+
+    .tarjetas .tarjeta {
+        flex-basis: calc(50% - 6px);
+        padding: 20px 15px;
+        min-height: 230px;
+    }
+
+    .tarjetas {
+        gap: 12px;
+    }
+
+    .tarjetas .tarjeta h3 {
+        font-size: 17px;
+    }
+
+    .tarjetas .tarjeta p,
+    .tarjetas .tarjeta a {
+        font-size: 12px;
+    }
+
+    .instagram {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .instagram-texto,
+    .instagram-cuadro {
+        width: 100%;
+    }
+
+    .instagram-cuadro {
+        min-height: 190px;
+    }
+
+    .ubicacion-cuadro h3 {
+        font-size: 21px;
+    }
+
+}
+
+
+/* ==========================================
+   12. ADAPTACIÓN PARA MÓVILES PEQUEÑOS
+========================================== */
+
+@media (max-width: 450px) {
+
+    .contenedor-catalogo .tarjeta {
+        flex-basis: 100%;
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .valores-grid .valor,
+    .tarjetas .tarjeta {
+        flex-basis: 100%;
+    }
+
+}
